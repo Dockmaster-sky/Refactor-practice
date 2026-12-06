@@ -24,7 +24,7 @@ function MovieCard({ movies, loading }) {
             ))
             : 
             movies.Search.map((movie) => (
-                <div className="movie__card--container">
+                <div className="movie__card--container" key={movie.imdbID}>
                 <Link to="details">
                     <div className="movie__img--wrapper">
                         <img src={movie.Poster} alt={movie.Title} className="movie__img"/>

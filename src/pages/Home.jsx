@@ -1,10 +1,23 @@
-import React from 'react'
+import React, { useState } from 'react'
 import MovieCard from '../components/ui/MovieCard'
+import { Link, Navigate } from 'react-router-dom'
 //add a search bar, a sliding bar, a sort option,
 //then add in the cards for the movies shown, and add a route to the movie id.
 //add a loading state
 
-function Home({ movies, loading }) {
+function Home({ movies, loading, callApi, keyWord, setKeyWord, setLoading}) {
+    const [id, setId] = useState();
+
+    function submitKey() {
+        callApi()
+        console.log("submitKey")
+    }
+
+    function logId() {
+        console.log()
+    }
+
+
   return (
     <>
         <div className="container">
@@ -30,11 +43,32 @@ function Home({ movies, loading }) {
                         </div>
                     </div>
                 </div>
+
+                <div className="search__bar--container">
+                    <h3 className="main__title">What movie are you in the mood for?</h3>
+                    <div className="search__bar">
+                        <input 
+                        type="text" 
+                        className="search__bar" 
+                        placeholder="key word..." 
+                        onChange={(event) => setKeyWord(event.target.value)}
+                        onKeyPress={(event) => {
+                            if (event.key === "Enter") {
+                                submitKey()
+                            }
+                        }}
+                        />
+                        <button id="btn" type="submit" onClick={submitKey}><b>Search</b></button>
+                    </div>
+                </div>
+
                 <div className="main__body">
-                    <MovieCard 
-                    movies={movies}
-                    loading={loading}
-                    />
+                    <Link to={`/details/${movies.Search.imdbID}`} className="movie__img--link" onClick={() => setLoading(true)}>
+                        <MovieCard 
+                        movies={movies}
+                        loading={loading}
+                        />
+                    </Link>
                 </div>
             </div>
         </div>

@@ -1,16 +1,16 @@
+//your home link is not working
+
 import React, { useEffect, useState } from 'react'
 import otter from "../assets/otter logo.jpg"
 import axios from 'axios'
+import { Link, Navigate } from 'react-router-dom'
 // add in the functions needed to call the api here
 
 
-function Nav({ callApi, keyWord, setKeyWord }) {
+function Nav({  }) {
     
 
-    function submitKey() {
-        callApi()
-        console.log("submitKey")
-    }
+    
     
 
   return (
@@ -26,33 +26,21 @@ function Nav({ callApi, keyWord, setKeyWord }) {
                 </div>
                 <div className="nav__links--container">
                     <div className="nav__links--wrapper">
-                        <ul className="nav__links">
-                            <li className="nav__link link__hover--effect home">Home</li>
-                            <li className="nav__link link__hover--effect favorites no-cursor">Favorites</li>
-                            <li className="nav__link link__hover--effect contact no-cursor">Donate</li>
-                        </ul>
+                        <div className="nav__links">
+                                <Link to="/" className="nav__link link__hover--effect home">
+                                    Home
+                                </Link>
+
+                            <Link className="nav__link link__hover--effect favorites no-cursor">Favorites</Link>
+                            <Link className="nav__link link__hover--effect contact no-cursor">Donate</Link>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </nav>
-    <div className="search__bar--container">
-        <h3 className="main__title">What movie are you in the mood for?</h3>
-        <div className="search__bar">
-            <input 
-            type="text" 
-            className="search__bar" 
-            placeholder="key word..." 
-            onChange={(event) => setKeyWord(event.target.value)}
-            onKeyPress={(event) => {
-                if (event.key === "Enter") {
-                    submitKey()
-                }
-            }}
-            />
-            <button id="btn" type="submit" onClick={submitKey}><b>Search</b></button>
-        </div>
-    </div>
+   
+    
     </>
   )
 }
