@@ -74,6 +74,7 @@ function MovieDetails({ loading, setLoading }) {
                             </div>
                             <div className="movie__details--info">
                                 
+                                <h2>Plot</h2>
                                 <p>{movie.Plot}</p>
                                 <h2>Actors </h2>
                                 <p>{movie.Actors}</p>
