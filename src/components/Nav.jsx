@@ -1,9 +1,8 @@
 //your home link is not working
 
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import otter from "../assets/otter logo.jpg"
-import axios from 'axios'
-import { Link, Navigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 // add in the functions needed to call the api here
 
 
