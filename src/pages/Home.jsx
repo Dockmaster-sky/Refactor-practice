@@ -2,8 +2,6 @@ import React, { useState } from 'react'
 import MovieCard from '../components/ui/MovieCard'
 import { Link } from 'react-router-dom'
 
-//add sliding bar and sorting functionality.
-// ill add the hook for displayed, and make the splice dynamic to the displayed.
 
 
 function Home({ movies, setMovies, loading, callApi, setKeyWord, hasSearched }) {
@@ -48,12 +46,12 @@ function Home({ movies, setMovies, loading, callApi, setKeyWord, hasSearched }) 
             <div className="row">
                 <div className="home__header">
                     <div className="slider__container">
-                        <label htmlFor="volume">Results: 10 </label>
+                        <label htmlFor="volume">Results: {displayed} </label>
                         <input 
                             id="volume" 
                             type="range" 
-                            min="0"
-                            max="20"
+                            min="1"
+                            max="10"
                             name="results" 
                             value={displayed} 
                             onChange={handleSliderChange} 

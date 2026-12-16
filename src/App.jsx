@@ -1,5 +1,3 @@
-// Home page: need a slider and sort options, loading state, and movieCard.
-
 
 import './App.css';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'; 

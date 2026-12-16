@@ -1,18 +1,3 @@
-// imdbID
-// api https://www.omdbapi.com/?apikey=79b2ef79&s=${keyWord}
-// okay so lets set up an api that loads on mount for the movie details. it will be on the url address sent via the link.
-// tt0093593
-
-
-// call the new api on click. you will need to get the info for the card that was clicked and send it to the dynamic api call.
-// pass in the information via props to your details component, and set up a loading state and a .map()
-
-// what if when i click on the card, the route dynamically pulls the imdbID, and useparams can grab it, then the loading state and 
-// api get called, and that populates the page data?
-
-
-
-
 
 import axios from 'axios';
 import React, { useEffect, useState } from 'react'
@@ -48,11 +33,34 @@ function MovieDetails({ loading, setLoading }) {
                 <Link to="/" className="nav__link link__hover--effect black">
                     <p className="back__link">Back</p>
                 </Link>
-              
-
                    
                 { loading ? 
-                ( <p>Loading...</p>) : movie ? (
+                ( <div className="movie__details--container skeleton">
+                        <div className="movie__details--footer">
+                            <h2>Title: ...</h2>
+                            <h2>Genre: ...</h2>
+                        </div>
+                        <div className="movie__details--wrapper">
+                            <div className="movie__poster--wrap">
+                                <div className="movie__details--poster">
+                                    <img src={null} alt="no image found" className="movie__details--img"/>
+                                </div>
+                            </div>
+                            <div className="movie__details--info">
+                                
+                                <p>Plot: ...</p>
+                                <h2>Actors: ...</h2>
+                                <h2>Awards: ...</h2>
+                                <h2>Language: ...</h2>
+                                <h2>Rated: ...</h2>
+                                <h2>Released: ...</h2>
+                                <h2>Run Time: ...</h2>
+                                <h2>Year: </h2>
+                                <h2>IMDB Rating: ...</h2>
+                            </div>
+                        </div>
+                        
+                    </div>) : movie ? (
                    <div className="movie__details--container">
                         <div className="movie__details--footer">
                             <h2>{movie.Title}</h2>
