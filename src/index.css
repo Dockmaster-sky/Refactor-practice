@@ -35,7 +35,7 @@ nav {
 width: 100%;
 height: 120px;
 /* background-image: url(assets/reels.jpg); */
-background: linear-gradient(to bottom, #eb4808f3 20%, #eb480896 80%);
+background: linear-gradient(to bottom, orange 20%, #eb760880 80%);
 background-size: contain;
 background-position: 0 50vh;
 padding: 8px;
@@ -442,15 +442,19 @@ color: orange;
 
 .movie__details--wrapper {
 display: flex;
-border: 1px solid orange;
+/* border: 1px solid orange; */
 border-radius: 8px;
+justify-content: center;
+align-items: center;
+background: linear-gradient(to right, rgba(255, 166, 0, 0.808) 20%, rgba(255, 166, 0, 0.199) 80%);
+padding-bottom: 16px;
 }
 
 .movie__poster--wrap {
 display: flex;
 align-items: center;
 width: 35%;
-height: 50vh;
+height: 550px;
 /* border-right: 1px solid orange; */
 }
 
@@ -472,6 +476,10 @@ height: 100%;
 display: flex;
 flex-direction: column;
 justify-content: center;
+}
+
+.movie__details--info p {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.212);
 }
 
 .movie__details--info p,

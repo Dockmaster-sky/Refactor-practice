@@ -75,14 +75,23 @@ function MovieDetails({ loading, setLoading }) {
                             <div className="movie__details--info">
                                 
                                 <p>{movie.Plot}</p>
-                                <h2>Actors: {movie.Actors}</h2>
-                                <h2>Awards: {movie.Awards}</h2>
-                                <h2>Language: {movie.Language}</h2>
-                                <h2>Rated: {movie.Rated}</h2>
-                                <h2>Released: {movie.Released}</h2>
-                                <h2>Run Time: {movie.Runtime}</h2>
-                                <h2>Year: {movie.Year}</h2>
-                                <h2>IMDB Rating: {movie.imdbRating}</h2>
+                                <h2>Actors </h2>
+                                <p>{movie.Actors}</p>
+                                <h2>Awards </h2>
+                                <p>{movie.Awards}</p>
+                                <h2>Language </h2>
+                                <p>{movie.Language}</p>
+                                <h2>Rated </h2>
+                                <p>{movie.Rated}</p>
+                                <h2>Released </h2>
+                                <p>{movie.Released}</p>
+                                <h2>Run Time</h2>
+                                <p>{movie.Runtime}</p>
+                                <h2>Year </h2>
+                                <p>{movie.Year}</p>
+                                <h2>IMDB Rating </h2>
+                                <p>{movie.imdbRating}</p>
+
                             </div>
                         </div>
                         
