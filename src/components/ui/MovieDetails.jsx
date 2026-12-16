@@ -29,10 +29,12 @@ function MovieDetails({ loading, setLoading }) {
   return (
     <>
         <div className="container">
-            <div className="row">
-                <Link to="/" className="nav__link link__hover--effect black">
-                    <p className="back__link">Back</p>
-                </Link>
+            <div className="row movie__details--row">
+                <div className="back_btn">
+                    <Link to="/" className="nav__link link__hover--effect black link__hover--effect-black">
+                        Back
+                    </Link>
+                </div>
                    
                 { loading ? 
                 ( <div className="movie__details--container skeleton">
