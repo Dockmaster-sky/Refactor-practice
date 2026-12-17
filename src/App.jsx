@@ -31,10 +31,7 @@ function App() {
   return (
     <>
     <Router>
-      <Nav 
-      callApi={callApi}
-      setKeyWord={setKeyWord}
-      />
+      <Nav />
         <Routes>
           <Route path="/" element={<Home 
           movies={movies}

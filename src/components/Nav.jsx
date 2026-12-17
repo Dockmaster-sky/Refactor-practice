@@ -5,7 +5,7 @@ import otter from "../assets/otter logo.jpg"
 import { Link } from 'react-router-dom'
 
 
-function Nav({  }) {
+function Nav() {
     
 
     

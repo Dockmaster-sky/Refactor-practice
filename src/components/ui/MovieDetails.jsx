@@ -14,7 +14,7 @@ function MovieDetails({ loading, setLoading }) {
             console.log(data);
             setMovie(data);
         } catch (error) {
-            console.error("Could not load movie detials:", error);
+            console.error("Could not load movie details:", error);
         } finally {
             setLoading(false);
         }
@@ -22,7 +22,7 @@ function MovieDetails({ loading, setLoading }) {
     
     useEffect(() => {
         callImdbId()
-    },[imdbID])
+    }, [])
 
     
 
@@ -45,7 +45,7 @@ function MovieDetails({ loading, setLoading }) {
                         <div className="movie__details--wrapper">
                             <div className="movie__poster--wrap">
                                 <div className="movie__details--poster">
-                                    <img src={null} alt="no image found" className="movie__details--img"/>
+                                    <img src={null} className="movie__details--img"/>
                                 </div>
                             </div>
                             <div className="movie__details--info">
@@ -71,7 +71,7 @@ function MovieDetails({ loading, setLoading }) {
                         <div className="movie__details--wrapper">
                             <div className="movie__poster--wrap">
                                 <div className="movie__details--poster">
-                                    <img src={movie.Poster} alt="no image found" className="movie__details--img"/>
+                                    <img src={movie.Poster} className="movie__details--img"/>
                                 </div>
                             </div>
                             <div className="movie__details--info">
