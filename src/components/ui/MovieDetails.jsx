@@ -21,8 +21,8 @@ function MovieDetails({ loading, setLoading }) {
   }
     
     useEffect(() => {
-        callImdbId
-    }, [imdbID])
+        callImdbId()
+    }, [])
 
     
 
