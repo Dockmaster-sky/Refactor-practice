@@ -7,22 +7,23 @@ function MovieDetails({ loading, setLoading }) {
     const [movie, setMovie] = useState(null);
     const { imdbID } = useParams()
     
-    async function callImdbId() {
-        setLoading(true)
-        try {
-            const { data } = await axios.get(`https://www.omdbapi.com/?apikey=79b2ef79&i=${imdbID}`);
-            console.log(data);
-            setMovie(data);
-        } catch (error) {
-            console.error("Could not load movie details:", error);
-        } finally {
-            setLoading(false);
-        }
-    }
+    
     
     useEffect(() => {
+        async function callImdbId() {
+            setLoading(true)
+            try {
+                const { data } = await axios.get(`https://www.omdbapi.com/?apikey=79b2ef79&i=${imdbID}`);
+                console.log(data);
+                setMovie(data);
+            } catch (error) {
+                console.error("Could not load movie details:", error);
+            } finally {
+                setLoading(false);
+            }
+        }
         callImdbId();
-    }, []);
+    }, [imdbID, setLoading]);
 
     
 
