@@ -18,11 +18,11 @@ function MovieDetails({ loading, setLoading }) {
         } finally {
             setLoading(false);
         }
-  }
+    }
     
     useEffect(() => {
-        callImdbId()
-    }, [])
+        callImdbId();
+    }, []);
 
     
 
