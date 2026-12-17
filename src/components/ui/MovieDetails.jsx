@@ -21,8 +21,8 @@ function MovieDetails({ loading, setLoading }) {
   }
     
     useEffect(() => {
-        callImdbId()
-    }, [])
+        callImdbId
+    }, [imdbID])
 
     
 
@@ -45,7 +45,7 @@ function MovieDetails({ loading, setLoading }) {
                         <div className="movie__details--wrapper">
                             <div className="movie__poster--wrap">
                                 <div className="movie__details--poster">
-                                    <img src={null} className="movie__details--img"/>
+                                    <img src={null} alt="movie poster missing" className="movie__details--img"/>
                                 </div>
                             </div>
                             <div className="movie__details--info">
@@ -71,7 +71,7 @@ function MovieDetails({ loading, setLoading }) {
                         <div className="movie__details--wrapper">
                             <div className="movie__poster--wrap">
                                 <div className="movie__details--poster">
-                                    <img src={movie.Poster} className="movie__details--img"/>
+                                    <img src={movie.Poster} alt="movie poster missing" className="movie__details--img"/>
                                 </div>
                             </div>
                             <div className="movie__details--info">
